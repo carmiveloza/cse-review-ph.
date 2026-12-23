@@ -38,6 +38,13 @@ window.REVIEW_SUBJECTS = [
       "subprofessional"
     ],
     "topics": [
+  "basic-arithmetic",
+  "Basic Arithmetic",
+  "Learn whole numbers, place value, addition, subtraction, multiplication, division, order of operations, integers, and mental mathematics.",
+  "5,002 − 1,786 = 3,216.",
+  "Remember to follow place-value rules and the correct order of operations."
+],
+    "topics": [
       [
         "fractions",
         "Fractions and Decimals",
